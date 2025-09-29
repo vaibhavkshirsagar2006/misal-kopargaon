@@ -1,0 +1,6 @@
+body{margin:0;font-family:Arial,sans-serif;}
+nav{display:flex;justify-content:space-between;padding:15px;background:#ff9900;color:#fff;}
+nav .nav-links a{color:#fff;margin:0 10px;text-decoration:none;font-weight:bold;}
+.about-us{padding:40px;background:#fff7e6;text-align:center;}
+.about-us img{width:100%;max-width:600px;height:auto;border-radius:10px;margin-top:20px;}
+.about-us a{color:#ff4d4d;text-decoration:none;font-weight:bold;}

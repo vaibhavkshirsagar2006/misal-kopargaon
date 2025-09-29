@@ -1,0 +1,8 @@
+body{margin:0;font-family:Arial,sans-serif;}
+nav{display:flex;justify-content:space-between;padding:15px;background:#ff9900;color:#fff;}
+nav .nav-links a{color:#fff;margin:0 10px;text-decoration:none;font-weight:bold;}
+.feedback-section{padding:40px;background:#fff3e6;text-align:center;}
+.feedback-section form{display:flex;flex-direction:column;gap:15px;max-width:400px;margin:0 auto;}
+.feedback-section input, .feedback-section textarea{padding:10px;border-radius:8px;border:1px solid #ccc;font-size:1em;}
+.feedback-section button{padding:10px 20px;background:#ff4d4d;color:#fff;border:none;border-radius:8px;font-weight:bold;cursor:pointer;}
+.feedback-section button:hover{background:#e60000;}
